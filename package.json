@@ -3,7 +3,12 @@
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./index.css -o ./dist/output.css",
+    "watch:css": "tailwindcss -i ./index.css -o ./dist/output.css --watch"
+  },
   "devDependencies": {
+    "@tailwindcss/cli": "^4.3.1",
     "@types/bun": "latest",
     "autoprefixer": "^10.4.24",
     "lucide-static": "^0.563.0",

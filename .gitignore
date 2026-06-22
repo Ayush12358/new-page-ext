@@ -4,6 +4,8 @@ node_modules
 # output
 out
 dist
+!dist/
+!dist/output.css
 *.tgz
 *.zip
 
@@ -33,3 +35,4 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 
 # Finder (MacOS) folder config
 .DS_Store
+package-lock.json
